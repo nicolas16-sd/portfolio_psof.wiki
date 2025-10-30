@@ -19,7 +19,6 @@ Objetivos Específicos:
 | Falta de tempo para implementação completa      | Alto    |
 | Perda de código por falta de commits frequentes | Alto    |
 | Dificuldade em CSS                              | Alto    |
-|-------------------------------------------------|---------|
 
 Estimativa de custo do projeto:
 | DESCRIÇÃO              | DETALHAMENTO                                                                                                   |
@@ -28,4 +27,3 @@ Estimativa de custo do projeto:
 | Carga horária estimada | 8 horas                                                                                                        |
 | Custo total do projeto | R$ 336,00                                                                                                      |
 | Observação             | O valor considera o tempo estimado para planejamento, desenvolvimento e finalização do portfólio profissional. |
-|-----------------------------------------------------------------------------------------------------------------------------------------|
